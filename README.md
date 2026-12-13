@@ -4,6 +4,8 @@ Berni Rush is a playable browser-based 3D arena game prototype built with React,
 
 PL: Berni Rush to interaktywny projekt game web. Nie jest prezentowany jako aplikacja biznesowa ani dopracowany produkt komercyjny.
 
+[Berni Rush — opis projektu](https://bernecki.dev/case-studies/berni-rush) w portfolio Kacpra Berneckiego.
+
 ## Live demo
 
 https://bernirushdemooo.vercel.app
